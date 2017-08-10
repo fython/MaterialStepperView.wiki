@@ -1,4 +1,4 @@
-## Item text
+## Item values
 
 If you use StepperItemView directly, your should set index, isLastItem, title and summary (Optional) in XML/Java manually.
 
