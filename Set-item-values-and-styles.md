@@ -20,11 +20,13 @@ You can customize your item view for custom normal/activated point color and don
 
 ### XML Attrs
 
-- **step_normal_color**: Normal point color (Default: Your theme primary color)
-- **step_activated_color**: Activated point color (Default: Grey 400)
+- **step_normal_color**: Normal point color (Default: Grey 500)
+- **step_activated_color**: Activated point color (Default: Blue 500)
 - **step_done_icon**: Done icon drawable (Default: `ic_done_white_16dp`, its size should be 16dp*16dp)
 - **step_animation_duration**: Animation duration (Default: `android.R.integer.config_shortAnimTime`)
 - **step_enabled_animation**: Animation enabled (Default: `true`)
+- **step_line_color**: Line color (Default: Grey 500)
+- **step_error_highlight_color**: Error Highlight color (Default: Red 500)
 
 ### Java setters
 
